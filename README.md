@@ -1,18 +1,56 @@
+<div align="center">
+
 # Fold Paper
 
-A calm, paper-like home screen for Android. It has no app grid and no endless pages: just the apps you choose, the time, today's tasks and a line or two you want to remember today. It was designed on a Galaxy Z Fold and makes the most of a foldable, but it works on ordinary phones too.
+**A calm, paper-like home screen for Android foldables (and ordinary phones).**
 
-## What it does
+No app grid. No endless pages. Just the apps you chose, the time, today's tasks and a line you want to remember today.
 
-- **A short, fixed home.** Up to 12 apps you pick, in one column on a phone or the cover screen and two columns when unfolded. It never scrolls. Hold the paper to edit.
-- **Tasks for today.** Open tasks sit beside or under the clock. Tap a ring to finish one, swipe right for the full list, or type `t call the bank` in search.
-- **Quotes for today.** Short lines you write to yourself for the day appear as a block quote under the clock. Type `q slow is smooth` in search, or use *+ Quote for today*. After midnight they move to *Earlier*.
-- **Swipe down to search.** Your keyboard opens straight away. Press Enter for the top result, or use the A–Z strip to browse without typing.
-- **Split-screen buttons (foldables and tablets).** Unfolded, an *On screen* bar along the bottom lets you open an app beside home, make one half full screen, or swap halves. Small minimise handles appear on split apps.
-- **Pop-up windows** (Samsung and other phones with freeform windows): hold an app → *Open in pop-up* opens it as a phone-shaped floating window.
-- **Line-art icons** that match a line-drawn wallpaper (Settings → Icons), and dark wallpapers dimmed gently toward black.
-- **Notification lines.** With notification access, the newest notification shows in red under its app. Nothing is stored or sent.
-- **Utility bubble.** An optional floating bubble with screenshot, flashlight, notifications, lock screen and quick commands.
+[**Download the latest APK**](../../releases/latest) · Free and open source (GPL-3.0) · No ads, no accounts, no tracking
+
+</div>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/cover-home.png" width="220" alt="Home on the cover screen"><br><sub>Home on the cover screen</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="220" alt="Swipe-down search with the A–Z strip"><br><sub>Swipe down to search</sub></td>
+    <td align="center"><img src="docs/screenshots/tasks.png" width="220" alt="Today's tasks"><br><sub>Today's tasks</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/screenshots/unfolded-split.png" width="460" alt="Unfolded: an app beside home with the split-screen bar"><br><sub>Unfolded: open an app beside home</sub></td>
+    <td align="center"><img src="docs/screenshots/bubble.png" width="220" alt="The utility bubble's ring of tools"><br><sub>Utility bubble</sub></td>
+  </tr>
+</table>
+
+## Why
+
+Most launchers try to show you everything. Fold Paper shows you as little as possible: a short, fixed list that never scrolls, so picking up the phone doesn't pull you into it. It was designed on a Galaxy Z Fold, so the cover screen gets a tidy one-handed home and the inner screen becomes a place to work side by side.
+
+## Main features
+
+### A short, fixed home
+- Up to **12 apps you pick**, in one column on a phone or the cover screen and two columns when unfolded. It never scrolls. Hold the paper to edit.
+- **Line-art icons** (Settings → Icons) trace every app icon into white outlines, to match a line-drawn wallpaper. Dark wallpapers are dimmed gently toward black.
+- **Notification lines:** with notification access, the newest notification shows in red under its app. Nothing is stored or sent.
+
+### Tasks and quotes for today
+- **Tasks** sit beside or under the clock. Tap a ring to finish one, swipe right for the full list, or type `t call the bank` in search.
+- **Quotes for today** are short lines you write to yourself. They show as a block quote under the clock. Type `q slow is smooth` in search. After midnight they move to *Earlier*.
+
+### Search
+- **Swipe down** anywhere on home. The keyboard opens straight away and Enter opens the top result.
+- An **A–Z strip** lets you browse every app without typing.
+
+### Made for foldables
+- **Split-screen bar (unfolded):** open an app beside home, make one half full screen, or swap halves. Small minimise handles appear on split apps.
+- **Open in pop-up:** hold an app → *Open in pop-up* opens it as a phone-shaped floating window (Samsung and other phones with freeform windows).
+
+### Quick access over any app
+- **Utility bubble:** an optional floating bubble you can drag anywhere. Tap it for a ring of tools: screenshot, flashlight, notifications, lock screen, the accessibility menu and quick commands.
+- **Quick commands:** in any app that offers *Add to Home screen* (a smart-home routine, say), add the shortcut to Fold Paper and run it from the bubble with one tap.
+- **Accessibility menu:** swipe left or up on home to switch your accessibility services on and off (needs a one-time adb grant, below).
 
 ## Install
 
