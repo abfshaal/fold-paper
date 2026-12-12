@@ -23,6 +23,19 @@ No app grid. No endless pages. Just the apps you chose, the time, today's tasks 
 
 <sub>Galaxy Z Fold cover screen, line-art icons on. Wallpaper is a generic sample.</sub>
 
+### Unfolded: side by side
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/screenshots/unfolded-home.png" alt="Unfolded home with the On screen bar"><br><sub>Unfolded home. The <i>On screen</i> bar opens recent apps beside home</sub></td>
+    <td align="center" width="50%"><img src="docs/screenshots/unfolded-split.png" alt="An app open beside home"><br><sub>One tap: Calculator beside home, with a button to make it full screen</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/open-beside-menu.png" alt="Hold an app: Open beside home or Open in pop-up"><br><sub>Hold any app: <i>Open beside home</i> or <i>Open in pop-up</i></sub></td>
+    <td align="center"><img src="docs/screenshots/popup.png" alt="An app in a phone-shaped pop-up window"><br><sub>A phone-shaped pop-up window over home</sub></td>
+  </tr>
+</table>
+
 ## Why
 
 Most launchers try to show you everything. Fold Paper shows you as little as possible: a short, fixed list that never scrolls, so picking up the phone doesn't pull you into it. It was designed on a Galaxy Z Fold, so the cover screen gets a tidy one-handed home and the inner screen becomes a place to work side by side.

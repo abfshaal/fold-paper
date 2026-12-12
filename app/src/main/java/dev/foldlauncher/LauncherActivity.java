@@ -512,7 +512,7 @@ public class LauncherActivity extends Activity {
     /** Serif text starts as paper ink; recolour it and add a shadow so cream text holds on a busy photo. */
     private void applyTone(View view) {
         if(view==topCard) return;
-        if(view instanceof TextView text) {
+        if(view instanceof TextView text && text.getTag(R.id.keep_text_color)==null) {
             int color=text.getCurrentTextColor();
             if(color==Paper.INK) text.setTextColor(tone.ink);
             else if(color==Paper.MUTED) text.setTextColor(tone.muted);
@@ -741,6 +741,8 @@ public class LauncherActivity extends Activity {
         TextView view=Paper.sans(this,title,14,dark ? tone.paper : tone.ink,false);view.setGravity(Gravity.CENTER);
         view.setSingleLine(true);view.setEllipsize(TextUtils.TruncateAt.END);view.setPadding(dp(12),0,dp(12),0);
         view.setBackground(dark ? Paper.fill(tone.ink,dp(23)) : Paper.pressable(Paper.outline(tone.ink,dp(1),dp(23)),dp(23)));
+        // A filled chip already contrasts with its own fill; applyTone must not recolour it to match the fill.
+        if(dark) view.setTag(R.id.keep_text_color,true);
         view.setContentDescription(description);
         if(click!=null) view.setOnClickListener(v->click.run());
         return view;

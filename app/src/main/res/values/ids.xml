@@ -4,4 +4,5 @@
     <item name="home_clock" type="id" />
     <item name="home_edit_query" type="id" />
     <item name="home_edit_app" type="id" />
+    <item name="keep_text_color" type="id" />
 </resources>
