@@ -1,0 +1,7 @@
+<resources>
+    <item name="app_search_result" type="id" />
+    <item name="app_home_tile" type="id" />
+    <item name="home_clock" type="id" />
+    <item name="home_edit_query" type="id" />
+    <item name="home_edit_app" type="id" />
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="home_edit_loading">Apps are loading. Try Edit shortly.</string>
+    <string name="wallpaper_preview">Wallpaper preview</string>
+    <string name="wallpaper_choose_prompt">Choose a wallpaper for your launcher</string>
+    <string name="wallpaper_choose">Choose image</string>
+    <string name="wallpaper_apply">Use wallpaper</string>
+    <string name="wallpaper_no_chooser">No image chooser is available.</string>
+    <string name="wallpaper_loading">Loading preview…</string>
+    <string name="wallpaper_preview_help">Preview · image fills the screen and crops to fit</string>
+    <string name="wallpaper_unreadable">Could not open that image. Choose another.</string>
+    <string name="wallpaper_saving">Saving wallpaper…</string>
+    <string name="wallpaper_applied">Wallpaper applied</string>
+    <string name="wallpaper_save_failed">Could not save wallpaper. Please try again.</string>
+    <string name="pane_access_name">Fold Paper pane controls</string>
+    <string name="pane_access_description">Lets Fold Launcher\'s minimise buttons work without Shizuku. Accessibility access reads where each app window is and which app it belongs to, and uses Samsung\'s split-screen divider to close a half and swap sides. It does not read app contents, and nothing leaves this device.</string>
+</resources>

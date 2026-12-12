@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+.DS_Store
+.adb.env
+__pycache__/
+# Release signing never goes in the repo.
+*.jks
+*.keystore
+keystore.properties
