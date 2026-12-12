@@ -14,15 +14,14 @@ No app grid. No endless pages. Just the apps you chose, the time, today's tasks 
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/cover-home.png" width="220" alt="Home on the cover screen"><br><sub>Home on the cover screen</sub></td>
-    <td align="center"><img src="docs/screenshots/search.png" width="220" alt="Swipe-down search with the A–Z strip"><br><sub>Swipe down to search</sub></td>
-    <td align="center"><img src="docs/screenshots/tasks.png" width="220" alt="Today's tasks"><br><sub>Today's tasks</sub></td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><img src="docs/screenshots/unfolded-split.png" width="460" alt="Unfolded: an app beside home with the split-screen bar"><br><sub>Unfolded: open an app beside home</sub></td>
-    <td align="center"><img src="docs/screenshots/bubble.png" width="220" alt="The utility bubble's ring of tools"><br><sub>Utility bubble</sub></td>
+    <td align="center"><img src="docs/screenshots/cover-home.png" width="200" alt="Home with today's tasks and a quote"><br><sub>Home</sub></td>
+    <td align="center"><img src="docs/screenshots/search.png" width="200" alt="Swipe-down search with the A–Z strip"><br><sub>Swipe down to search</sub></td>
+    <td align="center"><img src="docs/screenshots/tasks.png" width="200" alt="Today's tasks"><br><sub>Swipe right for tasks</sub></td>
+    <td align="center"><img src="docs/screenshots/bubble.png" width="200" alt="The utility bubble's ring of tools"><br><sub>Utility bubble</sub></td>
   </tr>
 </table>
+
+<sub>Galaxy Z Fold cover screen, line-art icons on. Wallpaper is a generic sample.</sub>
 
 ## Why
 
